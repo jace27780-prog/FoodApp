@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/FoodApp/static/css/main.1081cb11.css",
+    "main.js": "/FoodApp/static/js/main.136ad553.js",
+    "static/media/hero-bg.webp": "/FoodApp/static/media/hero-bg.19e66cc256d64f687953.webp",
+    "static/media/cheese-burger-7323672_640.webp": "/FoodApp/static/media/cheese-burger-7323672_640.d01bb190077f0b713d18.webp",
+    "static/media/pizza-2446700_640.webp": "/FoodApp/static/media/pizza-2446700_640.f778da3812ce25e84dd6.webp",
+    "static/media/taco-7623097_640_1.webp": "/FoodApp/static/media/taco-7623097_640_1.9da0c6e2ffc59a56f7b2.webp",
+    "static/media/spaghetti-787048_640.webp": "/FoodApp/static/media/spaghetti-787048_640.a45a21818dfef34544ac.webp",
+    "index.html": "/FoodApp/index.html",
+    "main.1081cb11.css.map": "/FoodApp/static/css/main.1081cb11.css.map",
+    "main.136ad553.js.map": "/FoodApp/static/js/main.136ad553.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1081cb11.css",
+    "static/js/main.136ad553.js"
+  ]
+}
